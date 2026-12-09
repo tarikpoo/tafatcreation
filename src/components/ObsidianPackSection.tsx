@@ -11,7 +11,7 @@ interface PackSlide {
   image: string;
 }
 
-const KITCHEN_OVERVIEW_IMAGE = '/src/assets/images/obsidian_pack_kitchen_narrow_hem_1795283262249.jpg';
+const C_OBSIDIAN_IMAGE = '/obsidian_pack_kitchen_narraa_hex_1795283262249.jpg';
 
 const OBSIDIAN_PACK_PIECES: PackSlide[] = [
   {
