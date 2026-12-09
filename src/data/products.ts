@@ -56,7 +56,7 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 62,
-    image: '/src/assets/images/black_tablecloth_amazigh_exact_1796377728543.jpg',
+    image: '/black_tablecloth_amazigh_exact_1796377728543.jpg',
     galleryImages: [
       '/black_tablecloth_amazigh_exact_1796377728543.jpg',
       '/assets/aistudio/image_69c950b9.png',
@@ -219,7 +219,7 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 24,
-    image: '/src/assets/images/obsidian_amazigh_runner_placemats_1795279307367.jpg',
+    image: '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
     galleryImages: [
       '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
       '/green_amazigh_runner_placemats_1795279798281.jpg',
@@ -260,7 +260,7 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 19,
-    image: '/src/assets/images/foudha_6seats_wide_green_1796396301847.jpg',
+    image: '/foudha_6seats_wide_green_1796396301847.jpg',
     galleryImages: [
       '/foudha_6seats_wide_green_1796396301847.jpg',
       '/foudha_6seats_exact_red_1796396837659.jpg',
@@ -302,7 +302,7 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 16,
-    image: '/src/assets/images/amazigh_6seats_clean_black_1796397788604.jpg',
+    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
     galleryImages: [
       '/amazigh_6seats_clean_black_1796397788604.jpg',
       '/amazigh_6seats_clean_green_1796397789112.jpg',
