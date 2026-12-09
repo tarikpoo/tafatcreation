@@ -96,12 +96,12 @@ export const PRODUCTS: ApronProduct[] = [
     priceLabel: '300 DA / pièce',
     rating: 4.9,
     reviewCount: 34,
-    image: '/src/assets/images/black_oak_amazigh_napkins_1796380568083.jpg',
+    image: '/black_oak_amazigh_napkins_1796380568083.jpg',
     galleryImages: [
-      '/src/assets/images/black_oak_amazigh_napkins_1796380568083.jpg',
-      '/src/assets/images/red_oak_amazigh_napkins_1796380567831.jpg',
-      '/src/assets/images/white_oak_amazigh_napkins_1796380568987.jpg',
-      '/src/assets/images/green_oak_amazigh_napkins_1796380569219.jpg'
+      '/black_oak_amazigh_napkins_1796380568083.jpg',
+      '/red_oak_amazigh_napkins_1796380567831.jpg',
+      '/white_oak_amazigh_napkins_1796380568987.jpg',
+      '/green_oak_amazigh_napkins_1796380569219.jpg'
     ],
     fabric: 'Pure Gabardine Absorbante Épaisse',
     weight: '420 g/m²',
