@@ -1,0 +1,6 @@
+{
+  "name": "Tafat Creation – Handcrafted Studio & Utility Aprons",
+  "description": "Bespoke handcrafted aprons for chefs, baristas, ceramists, and woodworkers. Premium Belgian linen, waxed canvas, leather straps, and custom monograms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
