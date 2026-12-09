@@ -135,14 +135,14 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 51,
-    image: '/src/assets/images/foudha_black_potholders_1796236377417.jpg',
+    image: '/foudha_black_potholders_1796236377417.jpg',
     galleryImages: [
-      '/src/assets/images/foudha_black_potholders_1796236377417.jpg',
-      '/src/assets/images/foudha_red_edge_potholders_1796378883908.jpg',
-      '/src/assets/images/foudha_green_edge_potholders_1796378884220.jpg',
-      '/src/assets/images/foudha_white_edge_potholders_1796378884416.jpg',
-      '/src/assets/images/potholders_foudha_navy_1796463461886.jpg',
-      '/src/assets/images/potholders_foudha_orange_1796463911908.jpg'
+      '/foudha_black_potholders_1796236377417.jpg',
+      '/foudha_red_edge_potholders_1796378883908.jpg',
+      '/foudha_green_edge_potholders_1796378884220.jpg',
+      '/foudha_white_edge_potholders_1796378884416.jpg',
+      '/potholders_foudha_navy_1796463461886.jpg',
+      '/potholders_foudha_orange_1796463911908.jpg'
     ],
     fabric: 'Tissu Foudha & Gabardine Isolante Matelassée',
     weight: '480 g/m²',
