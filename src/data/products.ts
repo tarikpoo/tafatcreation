@@ -177,14 +177,14 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 29,
-    image: '/src/assets/images/striped_kabyle_runner_placemats_1795278758220.jpg',
+    image: '/striped_kabyle_runner_placemats_1795278758220.jpg',
     galleryImages: [
-      '/src/assets/images/striped_kabyle_runner_placemats_1795278758220.jpg',
-      '/src/assets/images/green_border_kabyle_runner_placemats_1795280247311.jpg',
-      '/src/assets/images/red_border_kabyle_runner_placemats_1795280247523.jpg',
-      '/src/assets/images/cream_border_kabyle_runner_placemats_1795280247302.jpg',
-      '/src/assets/images/runner_4seats_foudha_navy_1796463462290.jpg',
-      '/src/assets/images/runner_4seats_foudha_beige_1796463913420.jpg'
+      '/striped_kabyle_runner_placemats_1795278758220.jpg',
+      '/green_border_kabyle_runner_placemats_1795280247311.jpg',
+      '/red_border_kabyle_runner_placemats_1795280247523.jpg',
+      '/cream_border_kabyle_runner_placemats_1795280247302.jpg',
+      '/runner_4seats_foudha_navy_1796463462290.jpg',
+      '/runner_4seats_foudha_beige_1796463913420.jpg'
     ],
     fabric: 'Tissage Rayé Foudha & Gabardine',
     weight: '340 g/m²',
@@ -221,11 +221,11 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 24,
     image: '/src/assets/images/obsidian_amazigh_runner_placemats_1795279307367.jpg',
     galleryImages: [
-      '/src/assets/images/obsidian_amazigh_runner_placemats_1795279307367.jpg',
-      '/src/assets/images/green_amazigh_runner_placemats_1795279798281.jpg',
-      '/src/assets/images/red_amazigh_runner_placemats_1795279799394.jpg',
-      '/src/assets/images/cream_amazigh_runner_placemats_1795279798864.jpg',
-      '/src/assets/images/runner_4seats_amazigh_navy_1796463464090.jpg'
+      '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
+      '/green_amazigh_runner_placemats_1795279798281.jpg',
+      '/red_amazigh_runner_placemats_1795279799394.jpg',
+      '/cream_amazigh_runner_placemats_1795279798864.jpg',
+      '/runner_4seats_amazigh_navy_1796463464090.jpg'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
     weight: '340 g/m²',
@@ -262,12 +262,12 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 19,
     image: '/src/assets/images/foudha_6seats_wide_green_1796396301847.jpg',
     galleryImages: [
-      '/src/assets/images/foudha_6seats_wide_green_1796396301847.jpg',
-      '/src/assets/images/foudha_6seats_exact_red_1796396837659.jpg',
-      '/src/assets/images/foudha_6seats_exact_cream_1796396838089.jpg',
-      '/src/assets/images/foudha_6seats_exact_black_1796396839158.jpg',
-      '/src/assets/images/runner_6seats_foudha_navy_1796463465018.jpg',
-      '/src/assets/images/runner_6seats_foudha_brown_1796463914155.jpg'
+      '/foudha_6seats_wide_green_1796396301847.jpg',
+      '/foudha_6seats_exact_red_1796396837659.jpg',
+      '/foudha_6seats_exact_cream_1796396838089.jpg',
+      '/foudha_6seats_exact_black_1796396839158.jpg',
+      '/runner_6seats_foudha_navy_1796463465018.jpg',
+      '/runner_6seats_foudha_brown_1796463914155.jpg'
     ],
     fabric: 'Tissage Rayé Foudha & Gabardine',
     weight: '340 g/m²',
@@ -304,12 +304,12 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 16,
     image: '/src/assets/images/amazigh_6seats_clean_black_1796397788604.jpg',
     galleryImages: [
-      '/src/assets/images/amazigh_6seats_clean_black_1796397788604.jpg',
-      '/src/assets/images/amazigh_6seats_clean_green_1796397789112.jpg',
-      '/src/assets/images/amazigh_6seats_red_1796397423769.jpg',
-      '/src/assets/images/amazigh_6seats_clean_cream_1796397788457.jpg',
-      '/src/assets/images/runner_6seats_amazigh_navy_1796463464394.jpg',
-      '/src/assets/images/runner_6seats_amazigh_orange_1796463914952.jpg'
+      '/amazigh_6seats_clean_black_1796397788604.jpg',
+      '/amazigh_6seats_clean_green_1796397789112.jpg',
+      '/amazigh_6seats_red_1796397423769.jpg',
+      '/amazigh_6seats_clean_cream_1796397788457.jpg',
+      '/runner_6seats_amazigh_navy_1796463464394.jpg',
+      '/runner_6seats_amazigh_orange_1796463914952.jpg'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
     weight: '340 g/m²',
