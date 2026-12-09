@@ -58,11 +58,11 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 62,
     image: '/src/assets/images/black_tablecloth_amazigh_exact_1796377728543.jpg',
     galleryImages: [
-      '/src/assets/images/black_tablecloth_amazigh_exact_1796377728543.jpg',
+      '/black_tablecloth_amazigh_exact_1796377728543.jpg',
       '/assets/aistudio/image_69c950b9.png',
-      '/src/assets/images/sand_tablecloth_micro_trim_1796230786100.jpg',
-      '/src/assets/images/tablecloth_emerald_amazigh_1796463461446.jpg',
-      '/src/assets/images/tablecloth_brown_amazigh_1796463913052.jpg'
+      '/sand_tablecloth_micro_trim_1796230786100.jpg',
+      '/tablecloth_emerald_amazigh_1796463461446.jpg',
+      '/tablecloth_brown_amazigh_1796463913052.jpg'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
     weight: '320 g/m²',
