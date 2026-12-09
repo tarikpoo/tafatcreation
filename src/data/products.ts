@@ -1,10 +1,10 @@
 import { ApronProduct, CustomerReview } from '../types/apron';
 
-export const HERO_BARISTA_IMAGE = '/src/assets/images/hero_apron_barista_1793987457398.jpg';
-export const CHEF_APRON_IMAGE = '/src/assets/images/collection_chef_apron_1793987457239.jpg';
-export const ARTISAN_APRON_IMAGE = '/src/assets/images/collection_artisan_apron_1793987456437.jpg';
-export const WORKSHOP_CANVAS_IMAGE = '/src/assets/images/collection_canvas_workshop_1793987458057.jpg';
-export const FABRIC_SWATCHES_IMAGE = '/src/assets/images/apron_fabric_swatches_1793987458259.jpg';
+export const HERO_BARISTA_IMAGE = '/hero_apron_barista_1793987457398.jpg';
+export const CHEF_APRON_IMAGE = '/collection_chef_apron_1793987457239.jpg';
+export const ARTISAN_APRON_IMAGE = '/collection_artisan_apron_1793987456437.jpg';
+export const WORKSHOP_CANVAS_IMAGE = '/collection_canvas_workshop_1793987458057.jpg';
+export const FABRIC_SWATCHES_IMAGE = '/apron_fabric_swatches_1793987458259.jpg';
 
 export const PRODUCTS: ApronProduct[] = [
   {
@@ -16,14 +16,14 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 48,
-    image: '/src/assets/images/apron_v2_red_trim_1796464837048.jpg',
+    image: '/apron_v2_red_trim_1796464837048.jpg',
     galleryImages: [
-      '/src/assets/images/apron_v2_red_trim_1796464837048.jpg',
-      '/src/assets/images/apron_v2_black_trim_1796464839337.jpg',
-      '/src/assets/images/apron_v2_brown_trim_1796464841741.jpg',
-      '/src/assets/images/apron_v2_beige_trim_1796464841839.jpg',
-      '/src/assets/images/apron_v2_green_trim_1796464838782.jpg',
-      '/src/assets/images/apron_v2_orange_trim_1796464843262.jpg'
+      '/apron_v2_red_trim_1796464837048.jpg',
+      '/apron_v2_black_trim_1796464839337.jpg',
+      '/apron_v2_brown_trim_1796464841741.jpg',
+      '/apron_v2_beige_trim_1796464841839.jpg',
+      '/apron_v2_green_trim_1796464838782.jpg',
+      '/apron_v2_orange_trim_1796464843262.jpg'
     ],
     fabric: 'Gabardine Sergée Brossée Épaisse',
     weight: '320 g/m²',
