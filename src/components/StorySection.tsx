@@ -85,7 +85,7 @@ export const StorySection: React.FC = () => {
             <div className="rounded-xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm flex flex-col">
               <div className="aspect-[4/3] overflow-hidden">
                 <img
-                  src="/src/assets/images/black_tablecloth_amazigh_exact_1796377728543.jpg"
+                  src="/black_tablecloth_amazigh_exact_1796377728543.jpg"
                   alt="Nappe en gabardine noir obsidienne bordée d’un fin galon amazigh"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
@@ -104,7 +104,7 @@ export const StorySection: React.FC = () => {
             <div className="rounded-xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm flex flex-col sm:translate-y-6">
               <div className="aspect-[4/3] overflow-hidden">
                 <img
-                  src="/src/assets/images/foudha_6seats_exact_red_1796396837659.jpg"
+                  src="/foudha_6seats_exact_red_1796396837659.jpg"
                   alt="Ensemble chemin de table et 6 sets tissage Foudha à bordure rouge carmin"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
