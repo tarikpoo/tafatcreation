@@ -30,7 +30,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'obsidian-amazigh-runner-placemats-6-seats',
-    src: '/src/assets/images/amazigh_6seats_red_1796397423769.jpg',
+    src: '/amazigh_6seats_red_1796397423769.jpg',
     alt: 'Ensemble chemin de table et 6 sets rouge carmin à galon amazigh sur table en chêne',
     categoryLabel: 'Table 6 Places · Amazigh',
     title: 'Chemin & 6 Sets Amazighs',
@@ -38,7 +38,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-runner-placemats-6-seats',
-    src: '/src/assets/images/foudha_6seats_wide_green_1796396301847.jpg',
+    src: '/foudha_6seats_wide_green_1796396301847.jpg',
     alt: 'Ensemble chemin de table et 6 sets Foudha à bordure vert émeraude',
     categoryLabel: 'Table 6 Places · Foudha',
     title: 'Chemin & 6 Sets Foudha',
@@ -46,7 +46,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-embroidered-tablecloth',
-    src: '/src/assets/images/black_tablecloth_amazigh_exact_1796377728543.jpg',
+    src: '/black_tablecloth_amazigh_exact_1796377728543.jpg',
     alt: 'Nappe de table noir obsidienne avec fin galon tissé amazigh',
     categoryLabel: 'Nappes d’Atelier',
     title: 'La Nappe Brodée Obsidienne',
@@ -54,7 +54,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-embroidered-towels',
-    src: '/src/assets/images/black_oak_amazigh_napkins_1796380568083.jpg',
+    src: '/black_oak_amazigh_napkins_1796380568083.jpg',
     alt: 'Lot de 6 serviettes de table carrées noires avec bordure amazighe',
     categoryLabel: 'Serviettes · Lot de 6',
     title: 'Serviettes Carrées Amazighes',
@@ -62,7 +62,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-runner-placemats',
-    src: '/src/assets/images/striped_kabyle_runner_placemats_1795278758220.jpg',
+    src: '/striped_kabyle_runner_placemats_1795278758220.jpg',
     alt: 'Chemin de table et 4 sets coordonnés en tissage rayé Foudha à bordure noire',
     categoryLabel: 'Table 4 Places · Foudha',
     title: 'Chemin & 4 Sets Foudha',
@@ -70,7 +70,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-embroidered-oven-mitts',
-    src: '/src/assets/images/foudha_black_potholders_1796236377417.jpg',
+    src: '/foudha_black_potholders_1796236377417.jpg',
     alt: 'Paire de maniques carrées matelassées en tissu Foudha à biais noir',
     categoryLabel: 'Accessoires Cuisine',
     title: 'Maniques Matelassées Foudha',
