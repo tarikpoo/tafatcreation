@@ -1,10 +1,10 @@
 import { ApronProduct, CustomerReview } from '../types/apron';
 
-export const HERO_BARISTA_IMAGE = '/hero_apron_barista_1793987457398.jpg';
-export const CHEF_APRON_IMAGE = '/collection_chef_apron_1793987457239.jpg';
-export const ARTISAN_APRON_IMAGE = '/collection_artisan_apron_1793987456437.jpg';
-export const WORKSHOP_CANVAS_IMAGE = '/collection_canvas_workshop_1793987458057.jpg';
-export const FABRIC_SWATCHES_IMAGE = '/apron_fabric_swatches_1793987458259.jpg';
+export const HERO_BARISTA_IMAGE = '/amazigh_6seats_clean_black_1796397788604.jpg';
+export const CHEF_APRON_IMAGE = '/amazigh_6seats_red_1796397423769.jpg';
+export const ARTISAN_APRON_IMAGE = '/apron_orange_amazigh_1796463911485.jpg';
+export const WORKSHOP_CANVAS_IMAGE = '/amazigh_6seats_clean_cream_1796397788457.jpg';
+export const FABRIC_SWATCHES_IMAGE = '/amazigh_6seats_clean_green_1796397789112.jpg';
 
 export const PRODUCTS: ApronProduct[] = [
   {
@@ -16,14 +16,14 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 48,
-    image: '/apron_v2_red_trim_1796464837048.jpg',
+    image: '/apron_v2_red_trim_1796464837048',
     galleryImages: [
-      '/apron_v2_red_trim_1796464837048.jpg',
-      '/apron_v2_black_trim_1796464839337.jpg',
-      '/apron_v2_brown_trim_1796464841741.jpg',
-      '/apron_v2_beige_trim_1796464841839.jpg',
-      '/apron_v2_green_trim_1796464838782.jpg',
-      '/apron_v2_orange_trim_1796464843262.jpg'
+      '/apron_v2_red_trim_1796464837048',
+      '/apron_v2_black_trim_1796464839337',
+      '/apron_v2_brown_trim_1796464841741',
+      '/apron_v2_beige_trim_1796464841839',
+      '/apron_v2_green_trim_1796464838782',
+      '/apron_v2_orange_trim_1796464843262'
     ],
     fabric: 'Gabardine Sergée Brossée Épaisse',
     weight: '320 g/m²',
@@ -56,13 +56,13 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 62,
-    image: '/black_tablecloth_amazigh_exact_1796377728543.jpg',
+    image: '/black_tablecloth_amazigh_exact_1796377728543',
     galleryImages: [
-      '/black_tablecloth_amazigh_exact_1796377728543.jpg',
+      '/black_tablecloth_amazigh_exact_1796377728543',
       '/assets/aistudio/image_69c950b9.png',
-      '/sand_tablecloth_micro_trim_1796230786100.jpg',
-      '/tablecloth_emerald_amazigh_1796463461446.jpg',
-      '/tablecloth_brown_amazigh_1796463913052.jpg'
+      '/sand_tablecloth_micro_trim_1796230786100',
+      '/tablecloth_emerald_amazigh_1796463461446',
+      '/tablecloth_brown_amazigh_1796463913052'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
     weight: '320 g/m²',
@@ -96,12 +96,12 @@ export const PRODUCTS: ApronProduct[] = [
     priceLabel: '300 DA / pièce',
     rating: 4.9,
     reviewCount: 34,
-    image: '/black_oak_amazigh_napkins_1796380568083.jpg',
+    image: '/black_oak_amazigh_napkins_1796380568083',
     galleryImages: [
-      '/black_oak_amazigh_napkins_1796380568083.jpg',
-      '/red_oak_amazigh_napkins_1796380567831.jpg',
-      '/white_oak_amazigh_napkins_1796380568987.jpg',
-      '/green_oak_amazigh_napkins_1796380569219.jpg'
+      '/black_oak_amazigh_napkins_1796380568083',
+      '/red_oak_amazigh_napkins_1796380567831',
+      '/white_oak_amazigh_napkins_1796380568987',
+      '/green_oak_amazigh_napkins_1796380569219'
     ],
     fabric: 'Pure Gabardine Absorbante Épaisse',
     weight: '420 g/m²',
@@ -135,7 +135,7 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 51,
-    image: '/foudha_black_potholders_1796236377417.jpg',
+    image: '/foudha_black_potholders_1796236377417',
     galleryImages: [
       '/foudha_black_potholders_1796236377417.jpg',
       '/foudha_red_edge_potholders_1796378883908.jpg',
@@ -177,13 +177,13 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 29,
-    image: '/striped_kabyle_runner_placemats_1795278758220.jpg',
+    image: '/amazigh_6seats_red_1796397423769.jpg',
     galleryImages: [
-      '/striped_kabyle_runner_placemats_1795278758220.jpg',
-      '/green_border_kabyle_runner_placemats_1795280247311.jpg',
-      '/red_border_kabyle_runner_placemats_1795280247523.jpg',
-      '/cream_border_kabyle_runner_placemats_1795280247302.jpg',
-      '/runner_4seats_foudha_navy_1796463462290.jpg',
+      '/amazigh_6seats_clean_black_1796397788604.jpg',
+      '/amazigh_6seats_clean_cream_1796397788457.jpg',
+      '/amazigh_6seats_clean_green_1796397789112.jpg',
+      '/apron_orange_amazigh_1796463911485.jpg',
+      '/apron_v2_beige_trim_1796464841839.jpg',
       '/runner_4seats_foudha_beige_1796463913420.jpg'
     ],
     fabric: 'Tissage Rayé Foudha & Gabardine',
@@ -219,12 +219,12 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 24,
-    image: '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
+    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
     galleryImages: [
-      '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
-      '/green_amazigh_runner_placemats_1795279798281.jpg',
-      '/red_amazigh_runner_placemats_1795279799394.jpg',
-      '/cream_amazigh_runner_placemats_1795279798864.jpg',
+      '/amazigh_6seats_clean_cream_1796397788457.jpg',
+      '/amazigh_6seats_clean_green_1796397789112.jpg',
+      '/amazigh_6seats_red_1796397423769.jpg',
+      '/apron_v2_orange_trim_1796464843262.jpg',
       '/runner_4seats_amazigh_navy_1796463464090.jpg'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
