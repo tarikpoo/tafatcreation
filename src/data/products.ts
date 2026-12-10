@@ -1,7 +1,7 @@
 import { ApronProduct, CustomerReview } from '../types/apron';
 
 export const HERO_BARISTA_IMAGE = '/amazigh_6seats_clean_black_1796397788604.jpg';
-export const CHEF_APRON_IMAGE = '/amazigh_6seats_red_1796397423769.jpg';
+export const CHEF_APRON_IMAGE = '/amazigh_6seats_red_1796397423769.jpg';amazigh_6seats_clean_green_1796397789112.jpg
 export const ARTISAN_APRON_IMAGE = '/apron_orange_amazigh_1796463911485.jpg';
 export const WORKSHOP_CANVAS_IMAGE = '/amazigh_6seats_clean_cream_1796397788457.jpg';
 export const FABRIC_SWATCHES_IMAGE = '/amazigh_6seats_clean_green_1796397789112.jpg';
@@ -18,7 +18,7 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 48,
     image: '/apron_v2_red_trim_1796464837048',
     galleryImages: [
-      '/apron_v2_red_trim_1796464837048',
+      '/src/assets/images/apron_v2_red_trim_1796464837048.jpg',
       '/apron_v2_black_trim_1796464839337',
       '/apron_v2_brown_trim_1796464841741',
       '/apron_v2_beige_trim_1796464841839',
@@ -260,9 +260,9 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 19,
-    image: '/foudha_6seats_wide_green_1796396301847.jpg',
+    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
     galleryImages: [
-      '/foudha_6seats_wide_green_1796396301847.jpg',
+      '/amazigh_6seats_clean_black_1796397788604.jpg',
       '/foudha_6seats_exact_red_1796396837659.jpg',
       '/foudha_6seats_exact_cream_1796396838089.jpg',
       '/foudha_6seats_exact_black_1796396839158.jpg',
