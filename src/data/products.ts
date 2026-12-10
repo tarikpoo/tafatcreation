@@ -16,14 +16,14 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 48,
-    image: '/apron_v2_red_trim_1796464837048',
+    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
     galleryImages: [
-      '/apron_v2_red_trim_1796464837048',
-      '/apron_v2_black_trim_1796464839337',
-      '/apron_v2_brown_trim_1796464841741',
-      '/apron_v2_beige_trim_1796464841839',
-      '/apron_v2_green_trim_1796464838782',
-      '/apron_v2_orange_trim_1796464843262'
+      '/amazigh_6seats_clean_cream_1796397788457.jpg',
+      '/amazigh_6seats_clean_green_1796397789112.jpg',
+      '/amazigh_6seats_red_1796397423769.jpg',
+      '/apron_v2_orange_trim_1796464843262.jpg',
+      '/apron_v2_brown_trim_1796464841741.jpg',
+      '/apron_v2_beige_trim_1796464841839.jpg'
     ],
     fabric: 'Gabardine Sergée Brossée Épaisse',
     weight: '320 g/m²',
