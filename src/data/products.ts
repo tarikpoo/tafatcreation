@@ -18,7 +18,7 @@ export const PRODUCTS: ApronProduct[] = [
     reviewCount: 48,
     image: '/apron_v2_red_trim_1796464837048',
     galleryImages: [
-      '/src/assets/images/apron_v2_red_trim_1796464837048.jpg',
+      '/apron_v2_red_trim_1796464837048',
       '/apron_v2_black_trim_1796464839337',
       '/apron_v2_brown_trim_1796464841741',
       '/apron_v2_beige_trim_1796464841839',
