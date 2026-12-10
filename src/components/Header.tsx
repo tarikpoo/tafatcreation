@@ -85,7 +85,7 @@ export const Header: React.FC<HeaderProps> = ({
             className="flex items-center shrink-0 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#143321] dark:focus-visible:ring-amber-400 rounded-md"
           >
             <img
-              src="/src/assets/images/tafat_creation_logo_bold_1796491264937.jpg"
+              src="/tafat_creation_logo_bold_1796491264937.jpg"
               alt="Tafat Création – Linge de table et couture"
               referrerPolicy="no-referrer"
               className="h-12 sm:h-16 w-auto object-contain rounded-md"
