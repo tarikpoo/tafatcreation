@@ -16,11 +16,11 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 48,
-    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
+    image: '/apron_v2_orange_trim_1796464843262.jpg',
     galleryImages: [
-      '/amazigh_6seats_clean_cream_1796397788457.jpg',
-      '/amazigh_6seats_clean_green_1796397789112.jpg',
-      '/amazigh_6seats_red_1796397423769.jpg',
+      '/apron_v2_orange_trim_1796464843262.jpg',
+      '/apron_v2_brown_trim_1796464841741.jpg',
+      '/apron_v2_beige_trim_1796464841839.jpg',
       '/apron_v2_orange_trim_1796464843262.jpg',
       '/apron_v2_brown_trim_1796464841741.jpg',
       '/apron_v2_beige_trim_1796464841839.jpg'
