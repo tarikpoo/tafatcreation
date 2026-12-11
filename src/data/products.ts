@@ -215,12 +215,12 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 24,
-    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
+    image: '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
     galleryImages: [
-      '/amazigh_6seats_clean_cream_1796397788457.jpg',
-      '/amazigh_6seats_clean_green_1796397789112.jpg',
-      '/amazigh_6seats_red_1796397423769.jpg',
-      '/apron_v2_orange_trim_1796464843262.jpg',
+      '/obsidian_amazigh_runner_placemats_1795279307367.jpg',
+      '/cream_amazigh_runner_placemats_1795279798864.jpg',
+      '/red_amazigh_runner_placemats_1795279799394.jpg',
+      '/green_amazigh_runner_placemats_1795279798281.jpg',
       '/runner_4seats_amazigh_navy_1796463464090.jpg'
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
