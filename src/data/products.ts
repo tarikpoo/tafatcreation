@@ -175,7 +175,8 @@ export const PRODUCTS: ApronProduct[] = [
     rating: 4.9,
     reviewCount: 29,
     image: '/amazigh_6seats_red_1796397423769.jpg',
-    galleryImages:  
+    galleryImages:   
+      '/foudha_6seats_exact_cream_1796396838089.jpg',
       '/foudha_4seats_wide_black_1796396301139.jpg',
       '/foudha_4seats_red_border_1796395992757.jpg',
       '/foudha_4seats_green_border_1796395991719.jpg',
