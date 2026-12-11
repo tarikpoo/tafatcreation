@@ -16,9 +16,9 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 48,
-    image: '/apron_v2_orange_trim_1796464843262.jpg',
+    image: '/apron_red_woman_design_hanger_1796999804835.jpg',
     galleryImages: [
-      '/apron_v2_red_trim_1796464837048.jpg',
+      '/apron_red_woman_design_hanger_1796999804835.jpg',
       '/apron_v2_brown_trim_1796464841741.jpg',
       '/apron_v2_black_trim_1796464839337.jpg',
     ],
