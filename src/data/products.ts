@@ -99,9 +99,9 @@ export const PRODUCTS: ApronProduct[] = [
     image: '/black_oak_amazigh_napkins_1796380568083.jpg',
     galleryImages: [
       '/black_oak_amazigh_napkins_1796380568083.jpg',
-      '/red_oak_amazigh_napkins_1796380567831',
-      '/white_oak_amazigh_napkins_1796380568987',
-      '/green_oak_amazigh_napkins_1796380569219'
+      '/red_oak_amazigh_napkins_1796380567831.jpg',
+      '/white_amazigh_napkins_styled_1796379892851.jpg',
+      '/green_oak_amazigh_napkins_1796380569219.jpg'
     ],
     fabric: 'Pure Gabardine Absorbante Épaisse',
     weight: '420 g/m²',
