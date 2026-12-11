@@ -174,9 +174,10 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 4.9,
     reviewCount: 29,
-    image: '/foudha_4seats_red_border_1796395992757.jpg',
+    image: '/foudha_6seats_black_border_1796395991874.jpg',
     galleryImages:   
-      '/foudha_4seats_wide_black_1796396301139.jpg',
+      '/foudha_6seats_black_border_1796395991874.jpg',
+      '/foudha_6seats_cream_border_1796395993464.jpg
       '/foudha_4seats_red_border_1796395992757.jpg',
       '/foudha_4seats_green_border_1796395991719.jpg',
       '/runner_4seats_foudha_beige_1796463913420.jpg'
