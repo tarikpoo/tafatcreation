@@ -256,9 +256,8 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 19,
-    image: '/amazigh_6seats_clean_black_1796397788604.jpg',
-    galleryImages: [
-      '/amazigh_6seats_clean_black_1796397788604.jpg',
+    image: '/foudha_6seats_exact_black_1796396839158.jpg',
+    galleryImages: [ 
       '/foudha_6seats_exact_red_1796396837659.jpg',
       '/foudha_6seats_exact_cream_1796396838089.jpg',
       '/foudha_6seats_exact_black_1796396839158.jpg',
