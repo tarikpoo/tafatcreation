@@ -1,7 +1,7 @@
 import { ApronProduct, CustomerReview } from '../types/apron';
 
 export const HERO_BARISTA_IMAGE = '/amazigh_6seats_clean_black_1796397788604.jpg';
-export const CHEF_APRON_IMAGE = '/amazigh_6seats_red_1796397423769.jpg';amazigh_6seats_clean_green_1796397789112.jpg
+export const CHEF_APRON_IMAGE = '/amazigh_6seats_red_1796397423769.jpg';
 export const ARTISAN_APRON_IMAGE = '/apron_orange_amazigh_1796463911485.jpg';
 export const WORKSHOP_CANVAS_IMAGE = '/amazigh_6seats_clean_cream_1796397788457.jpg';
 export const FABRIC_SWATCHES_IMAGE = '/amazigh_6seats_clean_green_1796397789112.jpg';
