@@ -20,7 +20,7 @@ export const PRODUCTS: ApronProduct[] = [
     galleryImages: [
       '/apron_v2_red_trim_1796464837048.jpg',
       '/apron_v2_brown_trim_1796464841741.jpg',
-      '/apron_v2_orange_trim_1796464843262.jpg'
+      '/apron_v2_black_trim_1796464839337.jpg',
     ],
     fabric: 'Gabardine Sergée Brossée Épaisse',
     weight: '320 g/m²',
