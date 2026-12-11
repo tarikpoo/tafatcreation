@@ -59,7 +59,7 @@ export const PRODUCTS: ApronProduct[] = [
     image: '/black_tablecloth_amazigh_exact_1796377728543.jpg',
     galleryImages: [
       '/black_tablecloth_amazigh_exact_1796377728543.jpg',
-      '/assets/aistudio/red_tablecloth_fine_trim_1796230826251.jpg',
+      '/red_tablecloth_fine_trim_1796230826251.jpg',
       '/sand_tablecloth_micro_trim_1796230786100.jpg',
       '/tablecloth_emerald_amazigh_1796463461446.jpg',
       '/tablecloth_brown_amazigh_1796463913052.jpg',
