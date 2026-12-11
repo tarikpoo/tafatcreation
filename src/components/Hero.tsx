@@ -62,7 +62,7 @@ const SHOWCASE_GALLERY: ShowcaseItem[] = [
   },
   {
     productId: 'heritage-runner-placemats',
-    src: '/striped_kabyle_runner_placemats_1795278758220.jpg',
+    src: '/red_amazigh_runner_placemats_1795279799394.jpg',
     alt: 'Chemin de table et 4 sets coordonnés en tissage rayé Foudha à bordure noire',
     categoryLabel: 'Table 4 Places · Foudha',
     title: 'Chemin & 4 Sets Foudha',
