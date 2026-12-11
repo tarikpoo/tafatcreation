@@ -56,9 +56,9 @@ export const PRODUCTS: ApronProduct[] = [
     currency: 'DA',
     rating: 5.0,
     reviewCount: 62,
-    image: '/black_tablecloth_amazigh_exact_1796377728543',
+    image: '/black_tablecloth_amazigh_exact_1796377728543.jpg',
     galleryImages: [
-      '/black_tablecloth_amazigh_exact_1796377728543',
+      '/black_tablecloth_amazigh_exact_1796377728543.jpg',
       '/assets/aistudio/image_69c950b9.png',
       '/sand_tablecloth_micro_trim_1796230786100',
       '/tablecloth_emerald_amazigh_1796463461446',
