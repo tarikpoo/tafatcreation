@@ -62,7 +62,7 @@ export const PRODUCTS: ApronProduct[] = [
       '/assets/aistudio/red_tablecloth_fine_trim_1796230826251.png',
       '/sand_tablecloth_micro_trim_1796230786100.jpg',
       '/tablecloth_emerald_amazigh_1796463461446.jpg',
-      '/tablecloth_brown_amazigh_1796463913052'
+      '/tablecloth_brown_amazigh_1796463913052.jpg',
     ],
     fabric: 'Gabardine Épaisse Mélangée Brossée',
     weight: '320 g/m²',
