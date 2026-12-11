@@ -175,12 +175,10 @@ export const PRODUCTS: ApronProduct[] = [
     rating: 4.9,
     reviewCount: 29,
     image: '/amazigh_6seats_red_1796397423769.jpg',
-    galleryImages: [
-      '/amazigh_6seats_clean_black_1796397788604.jpg',
-      '/amazigh_6seats_clean_cream_1796397788457.jpg',
-      '/amazigh_6seats_clean_green_1796397789112.jpg',
-      '/apron_orange_amazigh_1796463911485.jpg',
-      '/apron_v2_beige_trim_1796464841839.jpg',
+    galleryImages:  
+      '/foudha_4seats_wide_black_1796396301139.jpg',
+      '/foudha_4seats_red_border_1796395992757.jpg',
+      '/foudha_4seats_green_border_1796395991719.jpg',
       '/runner_4seats_foudha_beige_1796463913420.jpg'
     ],
     fabric: 'Tissage Rayé Foudha & Gabardine',
